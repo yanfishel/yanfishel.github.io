@@ -494,4 +494,8 @@ footer p {
     display: none;
   }
 
+  .display-only {
+    display: none;
+  }
+
 }
