@@ -1,0 +1,116 @@
+# Yan Fishel — Senior Frontend / Full-Stack Developer
+
+## Contact & Links
+- **Location:** Jerusalem, Israel
+- **Phone:** +972-54-2150610
+- **Email:** yfishel@gmail.com
+- **Website / Portfolio:** [https://www.fishart.co.il](https://www.fishart.co.il)
+- **GitHub / CV Link:** [https://yanfishel.github.io/](https://yanfishel.github.io/)
+
+---
+
+## Executive Summary
+Experienced Frontend & Full-Stack Developer with a robust background in UI/UX graphic design and modern web development. Specialized in building highly interactive, responsive, and performance-optimized web and mobile applications using React, Next.js, Vue.js, TypeScript, and Node.js. Deeply experienced in integrating advanced AI tools into workflow and application logic, with a track record ranging from smart virtual meeting platforms and WebRTC video applications to complex e-commerce systems and administrative enterprise platforms.
+
+---
+
+## Technical Skills & Tooling
+
+### Frontend Development
+- **Languages:** JavaScript (ES6+), TypeScript, HTML5, CSS3/SASS/Less
+- **Frameworks & Libraries:** React, Next.js, Vue.js, Gatsby, Electron, React Native
+- **State Management:** Redux, Redux-Saga, MobX, Zustand
+- **Styling & UI Libraries:** Tailwind CSS, Material UI (MUI), Styled-Components, Bootstrap
+- **Build Tools & Bundlers:** Webpack, Vite, Gulp, npm, yarn
+
+### Backend & Database Development
+- **Node.js & Frameworks:** Node.js, NestJS
+- **Other Backend Languages:** PHP (Laravel), Python (Django), Perl
+- **Databases:** MongoDB, PostgreSQL, MySQL
+
+### AI & Modern Workflow Tools
+- **AI Tooling & Coding Assistants:** Claude Code, JetBrains Junie, Google Gemini, OpenAI APIs, Figma Make
+- **AI Integration:** LLM integration, real-time AI conversation analysis context, automated workflows
+
+### Design, UI/UX & Multimedia
+- **Design Tools:** Figma, Lottie Animation, Canva, Adobe Photoshop, Adobe Illustrator, Inkscape
+- **Core Strengths:** Custom UI components, dynamic SVG filters, interactive animations, layout & graphic design
+
+---
+
+## Work Experience
+
+### Full-Stack Developer | ByondPitch ([byondpitch.com](https://byondpitch.com))
+*Nov 2023 – Sep 2025*
+- **Platform Overview:** Smart Virtual Meetings Platform combining WebRTC video calling and real-time AI conversation analysis.
+- **Key Responsibilities & Achievements:**
+  - Developed client-facing and admin/agent applications for online video consultation and call assistance.
+  - Integrated real-time AI services to analyze conversations during live video calls and provide live feedback/suggestions to agents.
+  - Connected key cloud and multimedia services: ChatGPT API, AWS (Amplify, Cognito, S3), Microsoft Azure Communication Services, and LiveKit (WebRTC).
+- **Tech Stack:** TypeScript, React, Zustand, Next.js, NestJS, MongoDB, WebRTC (LiveKit), AWS, Azure Communication Services.
+
+### Frontend Developer | Kemtai ([kemtai.com](https://kemtai.com))
+*Nov 2021 – May 2023*
+- **Platform Overview:** AI-driven Motion Tracking & Exercise Platform.
+- **Key Responsibilities & Achievements:**
+  - Implemented Material UI design systems to standardize design tokens across components.
+  - Refactored legacy codebases and split monolithic modules into maintainable microservice architectures.
+  - Engineered specialized interactive video players for workouts with overlay motion graphics and telemetry tracking.
+- **Tech Stack:** TypeScript, React, MobX, Material UI, Python, Django, PostgreSQL.
+
+### Frontend Developer | Brandbow (F4NTEC) ([brandbow.com](https://brandbow.com))
+*Jan 2021 – Aug 2021*
+- **Platform Overview:** Multi-channel e-commerce product creation and asset management system.
+- **Key Responsibilities & Achievements:**
+  - Built an e-commerce creation and management application from scratch.
+  - Developed features including secure auth/registration, interactive online Design Studio for merchandise customization, reporting, and direct integration with e-commerce APIs for item fulfillment.
+- **Tech Stack:** TypeScript, React, Redux, Redux-Saga, Next.js, Styled-components.
+
+### Frontend Developer / Team Lead | DSE Rec Center ([www.dserec.com](https://www.dserec.com))
+*Apr 2018 – Nov 2020*
+- **Platform Overview:** Enterprise recreation management software tailored for schools, universities, and municipalities.
+- **Key Responsibilities & Achievements:**
+  - Led front-end architecture and UI/UX design across core platform modules.
+  - Developed a scalable integration system for embedding DSE software into third-party portal systems.
+  - Built major functional modules: Facility Scheduling, Employee/Staff Scheduling, and Equipment Checkout/Inventory tracking.
+- **Tech Stack:** JavaScript, Vue.js, HTML5, SASS, Node.js, PHP, Laravel, Webpack.
+
+### Webmaster / Frontend Developer | Interlink Info Ltd. ([israelinfo.co.il](https://israelinfo.co.il))
+*Sep 2006 – Mar 2018*
+- **Platform Overview:** Major online media network and ticketing services provider.
+- **Key Responsibilities & Achievements:**
+  - Full-cycle design and frontend development for portal web properties: `israelinfo.co.il`, `news.israelinfo.co.il`, and `weather.israelinfo.co.il`.
+  - Built `cupatbravo.co.il` (Bravo online ticketing platform) and `kb.israelinfo.co.il` (Event & theatrical management system).
+  - Developed real-time visitor admission tracking systems, email marketing distribution tools, internal CRM systems, and hybrid desktop/mobile apps.
+- **Tech Stack:** JavaScript, React, Cordova, Electron, jQuery, Handlebars, HTML, CSS, SASS, Bootstrap, Gulp.
+
+### Graphics Designer | Web3d Web Studio
+*2004 – 2006*
+- Created custom website UI graphics, interactive web presentations, dynamic banner designs, and digital multimedia assets.
+
+### Graphics Designer | "Vestnik" Newspaper
+*2001 – 2004*
+- Handled commercial print advertising design, vector graphics creation, and full newspaper desktop publishing/layout layouting.
+
+---
+
+## Freelance & Specialized Projects
+
+### Startup "Mycelium" ([mycelium.ai](https://mycelium.ai)) — Frontend Developer
+- Designed and built real-time visual tracking interfaces for smart logistics delivery networks. Enabled users to trace object transfer paths to predefined destinations with interactive UI feedback.
+- **Tech Stack:** JavaScript, jQuery, HTML5, CSS3, SASS, Bootstrap, Handlebars, Gulp.
+
+### Custom Full-Stack E-Commerce & Commercial Websites
+- **All-playbacks.co.il:** Online audio marketplace and digital media library.
+- **Rusdm.ru:** Official portal for the Russian Ecclesiastical Mission.
+- **Mdsmed.co.il:** E-commerce site for medical products and equipment distribution.
+- **Additional client sites:** `Isramed.org`, `Doctorofer.co.il`, `Ent-ovnattamir.co.il`.
+- **Tech Stack:** PHP, MySQL, JavaScript, jQuery, HTML5, CSS3.
+
+---
+
+## Languages
+- **Russian:** Native
+- **Hebrew:** Fluent
+- **Ukrainian:** Fluent
+- **English:** Basic / Professional Working Reading Knowledge
